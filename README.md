@@ -1,38 +1,37 @@
-# THEORETICAL EVALUATION OF TMDCs AS PHOTOSENSITIZERS
+# First-Principles Study of 2D TMDCs as Photosensitizers
 
+This repository documents a master's project evaluating transition-metal dichalcogenides (TMDCs) as photosensitizers. It brings together project context, computational workflows, analysis scripts, and figures for density-functional theory (DFT) and planned many-body (GW-BSE) studies.
 
-This repository gathers the theoretical background, computational workflows, scripts, and data for a master's project on transition metal dichalcogenides (TMDCs) as photosensitizers. The aim is to assess their optical properties, excited state features, and charge-transfer characteristics to determine their utility in photochemical and photovoltaic applications.
+## Repository structure
 
-**Keywords:** TMDC, transition metal dichalcogenides, photosensitizer, DFT, TD-DFT, GW-BSE, exciton, optical absorption, spin–orbit coupling, charge transfer
+```text
+01_convergence/             Plane-wave cutoff and k-point convergence
+02_relaxation/              Structural relaxation and equation-of-state fitting
+03_electronic_structure/    Bands, DOS, and PDOS, with and without SOC
+04_work_function/           Electrostatic potential and work-function analysis
+05_yambo_gw_setup/          Yambo setup and GW/MBPT inputs
+06_scripts/                 Analysis and plotting scripts
+figures/                    Selected result figures
+Work_Schedule/              Project planning documents
+presentation_sujet/         Subject and presentation materials
+```
 
----
+The numbered directories provide the organized destinations for the WSe2 calculation files. Their README files list the expected contents. The calculation inputs, outputs, scripts, and figures still need to be added; this repository currently contains project context, planning, and presentation materials rather than the referenced QE/Yambo workflow files. No calculation results are implied by the directory structure alone.
 
-## Goals
+## Existing project materials
 
-- Understand the impact of TMDC structure and composition on their photophysical properties.
-- Develop and validate computational models for key TMDCs (MoS₂, WS₂, MoSe₂, WSe₂).
-- Quantify band gaps, absorption spectra, and excitonic features using first-principles methods (DFT, GW-BSE, TD-DFT).
-- Assess charge-transfer alignment and excited state lifetimes for practical photosensitizer scenarios.
+- `Context_for_Internship_EN.md` and `Mise_en_contexte_FR.md` — project context in English and French.
+- `Work_Schedule/` — planning document.
+- `presentation_sujet/` — project abstract and presentation PDFs.
 
+## Workflow and reproducibility
 
-## Repository Content
+When adding calculation data, include the input files and relevant small text outputs needed to understand each workflow. Record the Quantum ESPRESSO/Yambo versions, pseudopotential source and type, convergence settings, and commands used to generate results. Keep large temporary directories, wavefunctions, pseudopotential binaries, and bulky volumetric outputs out of Git; document how to obtain any required external data instead.
 
-- README.md — this file (project overview and instructions).
-- Work_Schedule/ — project planning and schedule documents (milestones, timelines, Gantt charts, weekly plans). Add spreadsheets, PDFs, or text files describing the work plan.
-- presentation_sujet/ — presentation materials and subject description (slides, PDF handouts, speaker notes, images, and related assets).
+## Software
 
+The planned workflow uses Quantum ESPRESSO, Yambo, Python, Bash, and Gnuplot. Python plotting/fitting scripts may require NumPy, SciPy, and Matplotlib; list exact versions once the scripts are added.
 
+## Project owner
 
----
-
-## Methodology and Workflow
-
-
-## Future Perspectives
-
-## Contact
-
-###  Project owner:  https://github.com/lorrainenediya-uy1
-###  Affiliation: University of Yaoundé I, Cameroon
-
----
+[ lorrainenediya-uy1 ](https://github.com/lorrainenediya-uy1) — University of Yaoundé I, Cameroon.
