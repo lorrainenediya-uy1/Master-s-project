@@ -12,7 +12,7 @@ This repository documents my first-principles computational materials science wo
 | **`QE_project_Onu.zip`** | $\mathrm{Hf}_2\mathrm{S}_2$, $\mathrm{Re}_2\mathrm{S}_2$ | Two-dimensional transition-metal chalcogenides | DFT electronic band structures **with and without** spin-orbit coupling (SOC) |
 | **`Work_Schedule/`** | — | Planning | Research timeline and work plan |
 | **`presentation_sujet/`** | $\mathrm{WSe}_2$ | Documentation | Project abstract and presentation slides (PDF) |
-
+| **`Context_for_Internship_EN.md`** / **`Mise_en_contexte_FR.md`** | — | Documentation | Project context in English and French |
 
 ---
 
