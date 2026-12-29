@@ -1,37 +1,36 @@
-# First-Principles Study of 2D TMDCs as Photosensitizers
+# First-Principles Study of 2D Transition-Metal Chalcogenides
 
-This repository documents a master's project evaluating transition-metal dichalcogenides (TMDCs) as photosensitizers. It brings together project context, computational workflows, analysis scripts, and figures for density-functional theory (DFT) and planned many-body (GW-BSE) studies.
+![DFT](https://img.shields.io/badge/Method-DFT%20%7C%20SOC%20%7C%20GW%20(draft)-1f6feb?style=flat-square)
+![Codes](https://img.shields.io/badge/Codes-Quantum%20ESPRESSO%20%7C%20Yambo-238636?style=flat-square)
+![Tools](https://img.shields.io/badge/Scripting-Python%20%7C%20Bash%20%7C%20Gnuplot-6e40c9?style=flat-square)
+![Status](https://img.shields.io/badge/Status-M.Sc.%20Research%20Portfolio-orange?style=flat-square)
 
-## Repository structure
+This repository documents my first-principles computational materials science work on **two-dimensional transition-metal chalcogenides**, conducted at the **University of Yaoundé I, Cameroon**. It brings together Quantum ESPRESSO input/output files, convergence test diagrams, electronic band-structure calculations, a draft Yambo GW setup, and project documentation.
 
-```text
-01_convergence/             Plane-wave cutoff and k-point convergence
-02_relaxation/              Structural relaxation and equation-of-state fitting
-03_electronic_structure/    Bands, DOS, and PDOS, with and without SOC
-04_work_function/           Electrostatic potential and work-function analysis
-05_yambo_gw_setup/          Yambo setup and GW/MBPT inputs
-06_scripts/                 Analysis and plotting scripts
-figures/                    Selected result figures
-Work_Schedule/              Project planning documents
-presentation_sujet/         Subject and presentation materials
-```
+---
 
-The numbered directories provide the organized destinations for the WSe2 calculation files. Their README files list the expected contents. The calculation inputs, outputs, scripts, and figures still need to be added; this repository currently contains project context, planning, and presentation materials rather than the referenced QE/Yambo workflow files. No calculation results are implied by the directory structure alone.
+## Project Overview
 
-## Existing project materials
+| Archive / Directory | Material(s) | Class | What Is Included |
+| :--- | :--- | :--- | :--- |
+| **`DFT_Claculation_WSe_zip`** | Monolayer $\mathrm{WSe}_2$ | Transition-metal dichalcogenide (TMDC) | Convergence test diagrams (`ecutwfc`, k-points), DFT calculations **without** SOC, band structure, pseudopotential details, and a draft Yambo **GW** setup |
+| **`QE_project_Onu.zip`** | $\mathrm{Hf}_2\mathrm{S}_2$, $\mathrm{Re}_2\mathrm{S}_2$ | Transition-metal chalcogenides | DFT electronic band structures **with and without** spin-orbit coupling (SOC) |
+| **`Work_Schedule/`** | — | Planning | Research timeline and work plan |
+| **`presentation_sujet/`** | $\mathrm{WSe}_2$ | Documentation | Project abstract and presentation slides (PDF) |
+| **`Context_for_Internship_EN.md`** / **`Mise_en_contexte_FR.md`** | — | Documentation | Project context in English and French |
 
-- `Context_for_Internship_EN.md` and `Mise_en_contexte_FR.md` — project context in English and French.
-- `Work_Schedule/` — planning document.
-- `presentation_sujet/` — project abstract and presentation PDFs.
+---
 
-## Workflow and reproducibility
+## Uploaded Calculation Scope
 
-When adding calculation data, include the input files and relevant small text outputs needed to understand each workflow. Record the Quantum ESPRESSO/Yambo versions, pseudopotential source and type, convergence settings, and commands used to generate results. Keep large temporary directories, wavefunctions, pseudopotential binaries, and bulky volumetric outputs out of Git; document how to obtain any required external data instead.
+```mermaid
+flowchart TD
+    A[2D Transition-Metal Chalcogenides] --> B[Monolayer WSe2: DFT_Claculation_WSe_zip]
+    A --> C[Hf2S2 & Re2S2: QE_project_Onu.zip]
 
-## Software
+    B --> B1[Convergence Test Diagrams]
+    B --> B2[DFT without SOC: Band Structure]
+    B --> B3[Draft Yambo GW Setup]
 
-The planned workflow uses Quantum ESPRESSO, Yambo, Python, Bash, and Gnuplot. Python plotting/fitting scripts may require NumPy, SciPy, and Matplotlib; list exact versions once the scripts are added.
-
-## Project owner
-
-[ lorrainenediya-uy1 ](https://github.com/lorrainenediya-uy1) — University of Yaoundé I, Cameroon.
+    C --> C1[DFT without SOC: Band Structure]
+    C --> C2[DFT with SOC: Band Structure]
